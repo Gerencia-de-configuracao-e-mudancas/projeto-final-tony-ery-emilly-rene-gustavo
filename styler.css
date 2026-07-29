@@ -139,6 +139,7 @@ main {
     width: 250px;
     height: 60px;
     cursor: pointer;
+    color: white;
     border: 1px solid white;
     text-transform: uppercase;
     background-color: transparent;
