@@ -171,4 +171,49 @@ main {
     width: 100%;
 
 
-} 
+}
+
+/* pagina contratar personal */
+
+.contratar-content {
+    min-height: 90vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 2rem;
+}
+
+.contratar-content button {
+    cursor: pointer;
+    border: 1px solid white;
+    text-transform: uppercase;
+    background-color: transparent;
+    color: white;
+    font-weight: bold;
+    letter-spacing: 0.15rem;
+    border-radius: 20px;
+    transition: 0.3s;
+}
+
+.contratar-content button:hover {
+    color: aliceblue;
+    background-color: rgb(61, 61, 61);
+}
+
+.btn-inscreva {
+    width: 320px;
+    height: 70px;
+    font-size: 1.6rem;
+}
+
+.contratar-nav {
+    display: flex;
+    gap: 20px;
+}
+
+.contratar-nav button {
+    width: 200px;
+    height: 55px;
+    font-size: 1.4rem;
+}
