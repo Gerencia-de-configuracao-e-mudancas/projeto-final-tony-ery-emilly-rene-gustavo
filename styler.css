@@ -135,7 +135,8 @@ main {
     gap: 20px;
 }
 
-.btns button {
+.btns button,
+.btns a {
     width: 250px;
     height: 60px;
     cursor: pointer;
@@ -147,14 +148,19 @@ main {
     border-radius: 20px;
     position: relative;
     transition: 1.5s;
+    display: flex;
+    align-items: center;
+    justify-content: center;
 }
 
-.btns button:hover{
+.btns button:hover,
+.btns a:hover {
     color:aliceblue;
     border: none;
 }
 
-.btns button :before {
+.btns button :before,
+.btns a :before {
   content: "";
   border-radius: 20px;
   bottom: 0;
@@ -167,8 +173,61 @@ main {
   transition: 1s;
 }
 
-.btns button :hover:before {
+.btns button :hover:before,
+.btns a :hover:before {
     width: 100%;
 
 
-} 
+}
+
+.info-text {
+    color: rgb(165, 165, 165);
+    text-align: center;
+    max-width: 250px;
+    font-size: 1.4rem;
+}
+
+/* login */
+
+.login-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1.5rem;
+    padding: 3rem;
+}
+
+.login-form {
+    display: flex;
+    flex-direction: column;
+    gap: 1.2rem;
+    width: 300px;
+}
+
+.login-form input {
+    height: 45px;
+    padding: 0 1rem;
+    border-radius: 10px;
+    border: 1px solid white;
+    background-color: transparent;
+    color: white;
+}
+
+.login-form button {
+    width: 100%;
+    height: 50px;
+    cursor: pointer;
+    border: 1px solid white;
+    text-transform: uppercase;
+    background-color: transparent;
+    color: white;
+    font-weight: bold;
+    letter-spacing: 0.1rem;
+    border-radius: 20px;
+}
+
+.login-form button:hover {
+    color: aliceblue;
+    background-color: rgb(61, 61, 61);
+    border: none;
+}
